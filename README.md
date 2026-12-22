@@ -29,15 +29,11 @@ Assuming you have already done `git clone && cd macaronoremo`:
 
 ### macOS
 
+You can grab the pre-built app from the Releases page on the right side. In case it won't open, open Terminal and run `xattr -r -d com.apple.quarantine /Applications/MacaronOREMO.app`.
+
 ```sh
 xcode-select --install  # skip if you already have the Xcode Command Line Tools
 make app                # builds dependencies then creates ./MacaronOREMO.app
-```
-
-Move it to /Applications. In case it can't open, run 
-
-```sh
-xattr -r -d com.apple.quarantine /Applications/MacaronOREMO.app
 ```
 
 If you want a universal binary, you can also do `make ARCHS="arm64 x86_64" app`.
