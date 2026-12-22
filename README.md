@@ -2,7 +2,7 @@
 
 OREMO belongs to nwp8861. This project is not affiliated with them.
 
-Since support for UTAU tools is pretty scarce, and unpolished on non-Windows systems, this is a fork of the original program with patches applied.
+Since support for UTAU tools is pretty scarce and unpolished on non-Windows systems, this is a fork of the original program with patches applied.
 
 Windows compilation and korede was not tested fully.
 
