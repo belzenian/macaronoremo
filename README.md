@@ -25,7 +25,7 @@ While the auto OTO tool was updated with a better implementation, it still write
 
 ## Building instructions
 
-Assuming you have already cloned the repository with git clone and cd macaronoremo:
+Assuming you have already done `git clone && cd macaronoremo`:
 
 ### macOS
 
@@ -48,7 +48,7 @@ If you want a universal binary, you can also do `make ARCHS="arm64 x86_64" app`.
 sudo apt install build-essential curl libasound2-dev                  # or your distro's equivalent
 sudo apt install libx11-dev libxft-dev libxss-dev libfontconfig1-dev  # only if you want 'make runtime'
 make                    # builds the helper programs into ./tools 
-make runtime            # builds tcl/tk in case it's not installed
+make runtime            # builds tcl/tk
 make install-desktop    # optional: DE integration
 ./oremo                 # start OREMO
 ```
