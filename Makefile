@@ -1,3 +1,4 @@
+.DEFAULT_GOAL := all
 #   make runtime       also build a private Tcl/Tk 8.6 into ./runtime (no system Tk needed)
 #   make app           builds everything
 #   make install-desktop  shell integration
