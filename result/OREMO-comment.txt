@@ -1,0 +1,168 @@
+‚ 	a
+‚¢	i
+‚¤	u
+‚¦	e
+‚¨	o
+‚©	ka
+‚«	ki
+‚­	ku
+‚¯	ke
+‚±	ko
+‚³	sa
+‚µ	shi
+‚·	su
+‚¹	se
+‚»	so
+‚½	ta
+‚¿	chi
+‚Â	tsu
+‚Ä	te
+‚Æ	to
+‚È	na
+‚É	ni
+‚Ê	nu
+‚Ë	ne
+‚Ì	no
+‚Í	ha
+‚Ð	hi
+‚Ó	fu
+‚Ö	he
+‚Ù	ho
+‚Ü	ma
+‚Ý	mi
+‚Þ	mu
+‚ß	me
+‚à	mo
+‚â	ya
+‚ä	yu
+‚æ	yo
+‚ç	ra
+‚è	ri
+‚é	ru
+‚ê	re
+‚ë	ro
+‚í	wa
+‚ð	wo
+‚ñ	N
+‚ª	ga
+‚¬	gi (not /ji/)
+‚®	gu
+‚°	ge (not /je/)
+‚²	go
+‚´	za
+‚¶	ji
+‚¸	zu
+‚º	ze
+‚¼	zo
+‚¾	da
+‚Å	de
+‚Ç	do
+‚Î	ba
+‚Ñ	bi
+‚Ô	bu
+‚×	be
+‚Ú	bo
+‚Ï	pa
+‚Ò	pi
+‚Õ	pu
+‚Ø	pe
+‚Û	po
+‚«‚á	kya
+‚«‚ã	kyu
+‚«‚å	kyo
+‚µ‚á	sha
+‚µ‚ã	shu
+‚µ‚å	sho
+‚¿‚á	cha
+‚¿‚ã	chu
+‚¿‚å	cho
+‚É‚á	nya
+‚É‚ã	nyu
+‚É‚å	nyo
+‚Ð‚á	hya
+‚Ð‚ã	hyu
+‚Ð‚å	hyo
+‚Ý‚á	mya
+‚Ý‚ã	myu
+‚Ý‚å	myo
+‚è‚á	rya (short /ri/ + long /ya/)
+‚è‚ã	ryu (short /ri/ + long /yu/)
+‚è‚å	ryo (short /ri/ + long /yo/)
+‚¬‚á	gya (short /gi/ + long /yo/)
+‚¬‚ã	gyu (short /gi/ + long /yo/)
+‚¬‚å	gyo (short /gi/ + long /yo/)
+‚¶‚á	ja
+‚¶‚ã	ju
+‚¶‚å	jo
+‚Ñ‚á	bya
+‚Ñ‚ã	byu
+‚Ñ‚å	byo
+‚Ò‚á	pya
+‚Ò‚ã	pyu
+‚Ò‚å	pyo
+‚¢‚¥	ye (short /i/ + long /e/), (not used much)
+‚«‚¥	short /ki/ + long /e/, (rarely used)
+‚µ‚¥	she (short /shi/ + long /e/), (not used much)
+‚¿‚¥	che, (not used much)
+‚É‚¥	short /ni/ + long /e/, (rarely used)
+‚Ð‚¥	short /hi/ + long /e/, (rarely used)
+‚Ý‚¥	short /mi/ + long /e/, (rarely used)
+‚è‚¥	short /ri/ + long /e/, (rarely used)
+‚¬‚¥	short /gi/ + long /e/, (rarely used)
+‚¶‚¥	je, (not used much)
+‚Ñ‚¥	short /bi/ + long /e/, (rarely used)
+‚Ò‚¥	short /pi/ + long /e/, (rarely used)
+‚¤‚Ÿ	short /u/  + long /a/, (rarely used)
+‚¤‚¡	short /u/  + long /i/, (not used much)
+‚¤‚¥	short /u/  + long /e/, (not used much)
+‚¤‚§	short /u/  + long /o/, (not used much)
+‚­‚Ÿ	short /ku/ + long /a/, (rarely used)
+‚­‚¡	short /ku/ + long /i/, (rarely used)
+‚­‚¥	short /ku/ + long /e/, (rarely used)
+‚­‚§	short /ku/ + long /o/, (rarely used)
+‚·‚Ÿ	short /su/ + long /a/, (rarely used)
+‚·‚¡	short /su/ + long /i/, (rarely used)
+‚·‚¥	short /su/ + long /e/, (rarely used)
+‚·‚§	short /su/ + long /o/, (rarely used)
+‚Â‚Ÿ	tsa (short /tsu/ + long /a/), (rarely used)
+‚Â‚¡	tsa (short /tsu/ + long /i/), (rarely used)
+‚Â‚¥	tsa (short /tsu/ + long /e/), (rarely used)
+‚Â‚§	tsa (short /tsu/ + long /o/), (rarely used)
+‚Ê‚Ÿ	short /nu/ + long /a/, (rarely used)
+‚Ê‚¡	short /nu/ + long /i/, (rarely used)
+‚Ê‚¥	short /nu/ + long /e/, (rarely used)
+‚Ê‚§	short /nu/ + long /o/, (rarely used)
+‚Ó‚Ÿ	fa (short /fu/ + long /a/), (not used much)
+‚Ó‚¡	fi (short /fu/ + long /i/), (not used much)
+‚Ó‚¥	fe (short /fu/ + long /e/), (not used much)
+‚Ó‚§	fo (short /fu/ + long /o/), (not used much)
+‚Þ‚Ÿ	short /mu/ + long /a/, (rarely used)
+‚Þ‚¡	short /mu/ + long /i/, (rarely used)
+‚Þ‚¥	short /mu/ + long /e/, (rarely used)
+‚Þ‚§	short /mu/ + long /o/, (rarely used)
+‚é‚Ÿ	short /ru/ + long /a/, (rarely used)
+‚é‚¡	short /ru/ + long /i/, (rarely used)
+‚é‚¥	short /ru/ + long /e/, (rarely used)
+‚é‚§	short /ru/ + long /o/, (rarely used)
+‚®‚Ÿ	short /gu/ + long /a/, (rarely used)
+‚®‚¡	short /gu/ + long /i/, (rarely used)
+‚®‚¥	short /gu/ + long /e/, (rarely used)
+‚®‚§	short /gu/ + long /o/, (rarely used)
+‚¸‚Ÿ	short /zu/ + long /a/, (rarely used)
+‚¸‚¡	short /zu/ + long /i/, (rarely used)
+‚¸‚¥	short /zu/ + long /e/, (rarely used)
+‚¸‚§	short /zu/ + long /o/, (rarely used)
+‚Ô‚Ÿ	short /bu/ + long /a/, (rarely used)
+‚Ô‚¡	short /bu/ + long /i/, (rarely used)
+‚Ô‚¥	short /bu/ + long /e/, (rarely used)
+‚Ô‚§	short /bu/ + long /o/, (rarely used)
+‚Õ‚Ÿ	short /pu/ + long /a/, (rarely used)
+‚Õ‚¡	short /pu/ + long /i/, (rarely used)
+‚Õ‚¥	short /pu/ + long /e/, (rarely used)
+‚Õ‚§	short /pu/ + long /o/, (rarely used)
+‚Ä‚¡	tyi (/ty/ in English), (not used much)
+‚Å‚¡	dyi (/dy/ in English), (not used much)
+‚Ä‚ã	tyu (short /ty/ + long /yu/), (rarely used)
+‚Å‚ã	dyu (short /dy/ + long /yu/), (rarely used)
+‚Æ‚£	/too/ in English, (not used much)
+‚Ç‚£	/do/ in English, (not used much)

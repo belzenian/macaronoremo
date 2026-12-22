@@ -1,0 +1,37 @@
+#!/bin/sh
+# OREMO launcher (macOS / Linux).
+# Uses the bundled Tcl/Tk in ./runtime if present (see "make runtime"),
+# otherwise the system's Tcl/Tk 8.6.
+SELF="$0"
+NAME="$(basename "$0")"          # "oremo" or "korede" (a link to this script)
+while [ -h "$SELF" ]; do
+  L="$(readlink "$SELF")"
+  case "$L" in /*) SELF="$L" ;; *) SELF="$(dirname "$SELF")/$L" ;; esac
+done
+APP="$(cd "$(dirname "$SELF")" && pwd -P)"
+SCRIPT="$APP/source/oremo-boot.tcl"
+[ "$NAME" = korede ] && SCRIPT="$APP/source/korede-boot.tcl"
+
+WISH=""
+for c in "$APP/runtime/bin/wish8.6" "$APP/runtime/Wish.app/Contents/MacOS/Wish"; do
+  [ -x "$c" ] && WISH="$c" && break
+done
+if [ -z "$WISH" ]; then
+  # PATH first, then the usual macOS package locations (Homebrew's tcl-tk@8 is "keg-only")
+  for c in wish8.6 /opt/homebrew/opt/tcl-tk@8/bin/wish8.6 /usr/local/opt/tcl-tk@8/bin/wish8.6 \
+           /opt/local/bin/wish8.6 wish; do
+    case "$c" in /*) [ -x "$c" ] && p="$c" || p="" ;; *) p="$(command -v "$c" 2>/dev/null)" ;; esac
+    [ -n "$p" ] && WISH="$p" && break
+  done
+fi
+if [ -z "$WISH" ]; then
+  echo "OREMO: Tcl/Tk 8.6 (wish) not found." >&2
+  echo "  Linux : install tk8.6   (e.g. sudo apt install tk8.6)" >&2
+  echo "  macOS : brew install tcl-tk@8   or run 'make runtime' to bundle one" >&2
+  exit 1
+fi
+# Tcl needs a UTF-8 locale to handle non-ASCII file names correctly (Linux)
+case "$(uname -s)" in
+  Linux) case "$(locale charmap 2>/dev/null)" in UTF-8) ;; *) export LC_ALL=C.UTF-8 ;; esac ;;
+esac
+exec "$WISH" "$SCRIPT" "$@"
