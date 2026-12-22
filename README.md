@@ -1,4 +1,4 @@
-# OREMO patched and updated for Linux and macOS
+# OREMO patched for Linux and macOS
 
 OREMO belongs to nwp8861. This project is not affiliated with them.
 
